@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Data & models (do not commit big data or checkpoints)
+data/
+models/
+outputs/
+*.ckpt
+*.pt
+*.bin
+
+# Editor
+.vscode/
+.idea/

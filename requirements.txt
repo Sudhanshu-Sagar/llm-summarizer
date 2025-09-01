@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+evaluate
+accelerate
+peft
+bitsandbytes
+fastapi
+uvicorn[standard]
+pypdf
+faiss-cpu
+wandb
